@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋 I am an aspiring game dev, currently learning a wide array of languages, 3D, music, and so much more. I am always looking for help with my project and look forward to everyone I meet along the way! If you have any questions, reach out to me at my email, bretlex1104@gmail.com. 
 
 <!--
 **Bret0isme/Bret0isme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
